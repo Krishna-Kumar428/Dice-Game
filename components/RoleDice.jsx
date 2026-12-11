@@ -1,8 +1,5 @@
 import styled from "styled-components";
 const RoleDice = ({currentDice, roleDice}) => {
-    // const [currentDice, setcurrentDice] = useState(1)
-
-    
 
     return (
         <Container>
@@ -10,10 +7,6 @@ const RoleDice = ({currentDice, roleDice}) => {
                 <img src={`images/dice_${currentDice}.png`} alt="Dice 1" onClick={roleDice} />
             </div>
             <p>Click on Dice to Role</p>
-            {/* <div className="buttons">
-                <button className="reset-btn">Reset Score</button>
-                <button className="showrule-btn">Show Rules</button>
-            </div> */}
         </Container>
     )
 }
